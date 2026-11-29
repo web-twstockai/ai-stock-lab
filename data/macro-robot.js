@@ -1,5 +1,5 @@
 window.MacroRobotData = {
-  "updatedAt": "2026/11/29 07:47",
+  "updatedAt": "2026/11/29 12:27",
   "status": "運作中",
   "summary": [
     {
@@ -1908,7 +1908,7 @@ window.MacroRobotData = {
       "country": "德國",
       "publishTime": "2026/11/30 21:00",
       "previous": "-0.2%",
-      "forecast": "-0.4%",
+      "forecast": "-0.3%",
       "actual": null,
       "status": "倒數 1 天",
       "statusLevel": "upcoming",
@@ -1921,8 +1921,8 @@ window.MacroRobotData = {
         "消費者物價指數",
         "中性"
       ],
-      "summary": "消費者物價指數 CPI 將於 2026/11/30 21:00 公布，市場關注前值 -0.2%、預期 -0.4%。",
-      "event": "德國 消費者物價指數 CPI，前值 -0.2%、預期 -0.4%、實際 尚未公布。",
+      "summary": "消費者物價指數 CPI 將於 2026/11/30 21:00 公布，市場關注前值 -0.2%、預期 -0.3%。",
+      "event": "德國 消費者物價指數 CPI，前值 -0.2%、預期 -0.3%、實際 尚未公布。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
