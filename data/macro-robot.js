@@ -1,5 +1,5 @@
 window.MacroRobotData = {
-  "updatedAt": "2026/11/30 07:47",
+  "updatedAt": "2026/11/30 12:27",
   "status": "運作中",
   "summary": [
     {
@@ -10,7 +10,7 @@ window.MacroRobotData = {
     },
     {
       "label": "即將公布",
-      "value": 113,
+      "value": 112,
       "unit": "個",
       "icon": "file"
     },
@@ -30,7 +30,7 @@ window.MacroRobotData = {
     {
       "label": "下一個事件",
       "value": "消費者物價指數 CPI",
-      "unit": "倒數 10 小時",
+      "unit": "倒數 9 小時",
       "icon": "filter"
     }
   ],
@@ -1875,9 +1875,9 @@ window.MacroRobotData = {
       "publishTime": "2026/11/30 17:00",
       "previous": "2.8",
       "forecast": "—",
-      "actual": null,
-      "status": "倒數 10 小時",
-      "statusLevel": "soon",
+      "actual": "2.7",
+      "status": "已公布",
+      "statusLevel": "published",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
       "importance": "高",
@@ -1888,7 +1888,7 @@ window.MacroRobotData = {
         "中性"
       ],
       "summary": "消費者物價指數 CPI 將於 2026/11/30 17:00 公布，市場關注前值 2.8、預期 —。",
-      "event": "德國 消費者物價指數 CPI，前值 2.8、預期 —、實際 尚未公布。",
+      "event": "德國 消費者物價指數 CPI，前值 2.8、預期 —、實際 2.7。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
@@ -1910,7 +1910,7 @@ window.MacroRobotData = {
       "previous": "-0.2%",
       "forecast": "-0.3%",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 9 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -1942,9 +1942,9 @@ window.MacroRobotData = {
       "country": "美國",
       "publishTime": "2026/11/30 22:45",
       "previous": "55.3",
-      "forecast": "55",
+      "forecast": "55.1",
       "actual": null,
-      "status": "倒數 15 小時",
+      "status": "倒數 11 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響市場風險偏好與資金輪動。",
@@ -1955,8 +1955,8 @@ window.MacroRobotData = {
         "PMI",
         "中性"
       ],
-      "summary": "PMI 採購經理人指數 將於 2026/11/30 22:45 公布，市場關注前值 55.3、預期 55。",
-      "event": "美國 PMI 採購經理人指數，前值 55.3、預期 55、實際 尚未公布。",
+      "summary": "PMI 採購經理人指數 將於 2026/11/30 22:45 公布，市場關注前值 55.3、預期 55.1。",
+      "event": "美國 PMI 採購經理人指數，前值 55.3、預期 55.1、實際 尚未公布。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響市場風險偏好與資金輪動。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
@@ -1979,7 +1979,7 @@ window.MacroRobotData = {
       "previous": "13.4",
       "forecast": "—",
       "actual": null,
-      "status": "倒數 16 小時",
+      "status": "倒數 12 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響全球資金成本、美元走勢與風險資產評價。",
@@ -2251,7 +2251,7 @@ window.MacroRobotData = {
       "sourcePublishTime": "2026/12/01 22:45 Asia/Taipei",
       "country": "美國",
       "publishTime": "2026/12/01 22:45",
-      "previous": "54.5",
+      "previous": "54.9",
       "forecast": "54.5",
       "actual": null,
       "status": "倒數 1 天",
@@ -3387,15 +3387,15 @@ window.MacroRobotData = {
       ]
     },
     {
-      "id": "macro-employment-change-qoq-final-q3-2026-20261207",
+      "id": "macro-employment-change-qoq-prel-q4-2026-20261207",
       "type": "macro",
       "title": "就業人數變化",
       "eventName": "就業人數變化",
-      "originalEventName": "Employment Change QoQ Final (Q3 2026)",
+      "originalEventName": "Employment Change QoQ Prel (Q4 2026)",
       "sourcePublishTime": "2026/12/07 18:00 Asia/Taipei",
       "country": "歐元區",
       "publishTime": "2026/12/07 18:00",
-      "previous": "0.1",
+      "previous": "0.4",
       "forecast": "—",
       "actual": null,
       "status": "倒數 7 天",
@@ -3409,8 +3409,8 @@ window.MacroRobotData = {
         "就業人數變化",
         "中性"
       ],
-      "summary": "就業人數變化 將於 2026/12/07 18:00 公布，市場關注前值 0.1、預期 —。",
-      "event": "歐元區 就業人數變化，前值 0.1、預期 —、實際 尚未公布。",
+      "summary": "就業人數變化 將於 2026/12/07 18:00 公布，市場關注前值 —、預期 —。",
+      "event": "歐元區 就業人數變化，前值 —、預期 —、實際 尚未公布。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響市場風險偏好與資金輪動。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
