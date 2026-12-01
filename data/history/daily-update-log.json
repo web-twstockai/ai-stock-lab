@@ -1,14 +1,5 @@
 [
   {
-    "ranAt": "2026-09-04T10:38:40.088796+00:00",
-    "targetDate": "2026-09-04",
-    "symbols": 1972,
-    "updatedSymbols": 1953,
-    "newRows": 1971,
-    "errors": 2,
-    "rebuildFailures": []
-  },
-  {
     "ranAt": "2026-09-07T10:36:57.530309+00:00",
     "targetDate": "2026-09-07",
     "symbols": 1972,
@@ -536,6 +527,15 @@
     "symbols": 1972,
     "updatedSymbols": 1946,
     "newRows": 1974,
+    "errors": 7,
+    "rebuildFailures": []
+  },
+  {
+    "ranAt": "2026-12-01T10:37:48.414965+00:00",
+    "targetDate": "2026-12-01",
+    "symbols": 1972,
+    "updatedSymbols": 1948,
+    "newRows": 1967,
     "errors": 7,
     "rebuildFailures": []
   }
