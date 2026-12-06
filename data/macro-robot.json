@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/12/06 07:45",
+  "updatedAt": "2026/12/06 12:25",
   "status": "運作中",
   "summary": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "label": "即將公布",
-      "value": 100,
+      "value": 102,
       "unit": "個",
       "icon": "file"
     },
@@ -5962,6 +5962,74 @@
       ]
     },
     {
+      "id": "macro-s-p-global-composite-pmi-final-dec-2026-20270106",
+      "type": "macro",
+      "title": "綜合 PMI",
+      "eventName": "綜合 PMI",
+      "originalEventName": "S&P Global Composite PMI Final (Dec. 2026)",
+      "sourcePublishTime": "2027/01/06 16:55 Asia/Taipei",
+      "country": "德國",
+      "publishTime": "2027/01/06 16:55",
+      "previous": "—",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 31 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響市場風險偏好與資金輪動。",
+      "importance": "中高",
+      "timestamp": "2027/01/06 16:55",
+      "tags": [
+        "德國",
+        "綜合",
+        "中性"
+      ],
+      "summary": "綜合 PMI 將於 2027/01/06 16:55 公布，市場關注前值 —、預期 —。",
+      "event": "德國 綜合 PMI，前值 —、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響市場風險偏好與資金輪動。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://www.pmi.spglobal.com/public",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-s-p-global-services-pmi-final-dec-2026-20270106",
+      "type": "macro",
+      "title": "服務業 PMI",
+      "eventName": "服務業 PMI",
+      "originalEventName": "S&P Global Services PMI Final (Dec. 2026)",
+      "sourcePublishTime": "2027/01/06 16:55 Asia/Taipei",
+      "country": "德國",
+      "publishTime": "2027/01/06 16:55",
+      "previous": "—",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 31 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響市場風險偏好與資金輪動。",
+      "importance": "中高",
+      "timestamp": "2027/01/06 16:55",
+      "tags": [
+        "德國",
+        "服務業",
+        "中性"
+      ],
+      "summary": "服務業 PMI 將於 2027/01/06 16:55 公布，市場關注前值 —、預期 —。",
+      "event": "德國 服務業 PMI，前值 —、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響市場風險偏好與資金輪動。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://www.pmi.spglobal.com/public",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
       "id": "macro-ppi-dec-2026-20270114",
       "type": "macro",
       "title": "生產者物價指數 PPI",
@@ -6193,6 +6261,6 @@
     "horizonDays": 62,
     "calendarWindow": "2026-11-22~2027-02-06",
     "automation": "GitHub Actions macro-due-check every 30 minutes; fetch actual values after publish time.",
-    "fetchedEvents": 176
+    "fetchedEvents": 178
   }
 }
