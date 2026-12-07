@@ -1,10 +1,10 @@
 window.IntelligenceOverviewData = {
-  "updatedAt": "2026/12/06 12:25",
+  "updatedAt": "2026/12/07 07:45",
   "status": "運作中",
   "cards": [
     {
       "label": "今日偵測情報",
-      "value": 278,
+      "value": 279,
       "unit": "筆",
       "icon": "file"
     },
