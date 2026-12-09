@@ -4,7 +4,7 @@ window.IntelligenceOverviewData = {
   "cards": [
     {
       "label": "今日偵測情報",
-      "value": 268,
+      "value": 269,
       "unit": "筆",
       "icon": "file"
     },

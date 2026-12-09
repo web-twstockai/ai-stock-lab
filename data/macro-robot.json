@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/12/09 07:46",
+  "updatedAt": "2026/12/09 12:26",
   "status": "運作中",
   "summary": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "label": "即將公布",
-      "value": 109,
+      "value": 110,
       "unit": "個",
       "icon": "file"
     },
@@ -30,7 +30,7 @@
     {
       "label": "下一個事件",
       "value": "FOMC 利率決議",
-      "unit": "倒數 20 小時",
+      "unit": "倒數 15 小時",
       "icon": "filter"
     }
   ],
@@ -2259,7 +2259,7 @@
       "previous": "4.1",
       "forecast": "4.25",
       "actual": null,
-      "status": "倒數 20 小時",
+      "status": "倒數 15 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響全球資金成本、美元走勢與風險資產評價。",
@@ -2294,7 +2294,7 @@
       "previous": "—",
       "forecast": "—",
       "actual": null,
-      "status": "倒數 20 小時",
+      "status": "倒數 16 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響全球資金成本、美元走勢與風險資產評價。",
@@ -3911,7 +3911,7 @@
       "country": "歐元區",
       "publishTime": "2026/12/17 21:15",
       "previous": "—",
-      "forecast": "—",
+      "forecast": "2.9",
       "actual": null,
       "status": "倒數 8 天",
       "statusLevel": "upcoming",
@@ -3924,8 +3924,8 @@
         "ECB",
         "中性"
       ],
-      "summary": "ECB 利率決議 將於 2026/12/17 21:15 公布，市場關注前值 —、預期 —。",
-      "event": "歐元區 ECB 利率決議，前值 —、預期 —、實際 尚未公布。",
+      "summary": "ECB 利率決議 將於 2026/12/17 21:15 公布，市場關注前值 —、預期 2.9。",
+      "event": "歐元區 ECB 利率決議，前值 —、預期 2.9、實際 尚未公布。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響全球資金成本、美元走勢與風險資產評價。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
@@ -5301,40 +5301,6 @@
       ]
     },
     {
-      "id": "macro-ppi-mom-nov-2026-20270105",
-      "type": "macro",
-      "title": "生產者物價指數 PPI",
-      "eventName": "生產者物價指數 PPI",
-      "originalEventName": "PPI MoM (Nov. 2026)",
-      "sourcePublishTime": "2027/01/05 18:00 Asia/Taipei",
-      "country": "歐元區",
-      "publishTime": "2027/01/05 18:00",
-      "previous": "1.7",
-      "forecast": "—",
-      "actual": null,
-      "status": "倒數 27 天",
-      "statusLevel": "upcoming",
-      "direction": "中性",
-      "impact": "影響市場風險偏好與資金輪動。",
-      "importance": "中高",
-      "timestamp": "2027/01/05 18:00",
-      "tags": [
-        "歐元區",
-        "生產者物價指數",
-        "中性"
-      ],
-      "summary": "生產者物價指數 PPI 將於 2027/01/05 18:00 公布，市場關注前值 1.7、預期 —。",
-      "event": "歐元區 生產者物價指數 PPI，前值 1.7、預期 —、實際 尚未公布。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響市場風險偏好與資金輪動。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://ec.europa.eu/eurostat/",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
       "id": "macro-inflation-rate-mom-prel-dec-2026-20270105",
       "type": "macro",
       "title": "通膨率",
@@ -5359,6 +5325,40 @@
       ],
       "summary": "通膨率 將於 2027/01/05 21:00 公布，市場關注前值 -0.5、預期 —。",
       "event": "德國 通膨率，前值 -0.5、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://www.destatis.de",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-consumer-price-index-final-nov-2026-20270105",
+      "type": "macro",
+      "title": "Consumer Price Index Final (Nov. 2026)",
+      "eventName": "Consumer Price Index Final (Nov. 2026)",
+      "originalEventName": "Consumer Price Index Final (Nov. 2026)",
+      "sourcePublishTime": "2027/01/05 21:00 Asia/Taipei",
+      "country": "德國",
+      "publishTime": "2027/01/05 21:00",
+      "previous": "126.4",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 27 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "importance": "中高",
+      "timestamp": "2027/01/05 21:00",
+      "tags": [
+        "德國",
+        "Consumer",
+        "中性"
+      ],
+      "summary": "Consumer Price Index Final (Nov. 2026) 將於 2027/01/05 21:00 公布，市場關注前值 126.4、預期 —。",
+      "event": "德國 Consumer Price Index Final (Nov. 2026)，前值 126.4、預期 —、實際 尚未公布。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
@@ -5505,6 +5505,108 @@
       ]
     },
     {
+      "id": "macro-cpi-flash-dec-2026-20270106",
+      "type": "macro",
+      "title": "消費者物價指數 CPI",
+      "eventName": "消費者物價指數 CPI",
+      "originalEventName": "CPI Flash (Dec. 2026)",
+      "sourcePublishTime": "2027/01/06 18:00 Asia/Taipei",
+      "country": "歐元區",
+      "publishTime": "2027/01/06 18:00",
+      "previous": "104.15",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 28 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "importance": "高",
+      "timestamp": "2027/01/06 18:00",
+      "tags": [
+        "歐元區",
+        "消費者物價指數",
+        "中性"
+      ],
+      "summary": "消費者物價指數 CPI 將於 2027/01/06 18:00 公布，市場關注前值 104.15、預期 —。",
+      "event": "歐元區 消費者物價指數 CPI，前值 104.15、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://ec.europa.eu/eurostat/",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-core-inflation-rate-yoy-flash-dec-2026-20270106",
+      "type": "macro",
+      "title": "核心通膨率",
+      "eventName": "核心通膨率",
+      "originalEventName": "Core Inflation Rate YoY Flash (Dec. 2026)",
+      "sourcePublishTime": "2027/01/06 18:00 Asia/Taipei",
+      "country": "歐元區",
+      "publishTime": "2027/01/06 18:00",
+      "previous": "2.4",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 28 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "importance": "中高",
+      "timestamp": "2027/01/06 18:00",
+      "tags": [
+        "歐元區",
+        "核心通膨率",
+        "中性"
+      ],
+      "summary": "核心通膨率 將於 2027/01/06 18:00 公布，市場關注前值 2.4、預期 —。",
+      "event": "歐元區 核心通膨率，前值 2.4、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://ec.europa.eu/eurostat/",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-inflation-rate-yoy-flash-dec-2026-20270106",
+      "type": "macro",
+      "title": "通膨率",
+      "eventName": "通膨率",
+      "originalEventName": "Inflation Rate YoY Flash (Dec. 2026)",
+      "sourcePublishTime": "2027/01/06 18:00 Asia/Taipei",
+      "country": "歐元區",
+      "publishTime": "2027/01/06 18:00",
+      "previous": "3.7",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 28 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "importance": "中高",
+      "timestamp": "2027/01/06 18:00",
+      "tags": [
+        "歐元區",
+        "通膨率",
+        "中性"
+      ],
+      "summary": "通膨率 將於 2027/01/06 18:00 公布，市場關注前值 3.7、預期 —。",
+      "event": "歐元區 通膨率，前值 3.7、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://ec.europa.eu/eurostat/",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
       "id": "macro-adp-employment-change-dec-2026-20270106",
       "type": "macro",
       "title": "ADP 就業人數",
@@ -5573,6 +5675,74 @@
       ]
     },
     {
+      "id": "macro-ppi-mom-nov-2026-20270107",
+      "type": "macro",
+      "title": "生產者物價指數 PPI",
+      "eventName": "生產者物價指數 PPI",
+      "originalEventName": "PPI MoM (Nov. 2026)",
+      "sourcePublishTime": "2027/01/07 18:00 Asia/Taipei",
+      "country": "歐元區",
+      "publishTime": "2027/01/07 18:00",
+      "previous": "1.7",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 29 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響市場風險偏好與資金輪動。",
+      "importance": "中高",
+      "timestamp": "2027/01/07 18:00",
+      "tags": [
+        "歐元區",
+        "生產者物價指數",
+        "中性"
+      ],
+      "summary": "生產者物價指數 PPI 將於 2027/01/07 18:00 公布，市場關注前值 1.7、預期 —。",
+      "event": "歐元區 生產者物價指數 PPI，前值 1.7、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響市場風險偏好與資金輪動。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://ec.europa.eu/eurostat/",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-unemployment-rate-nov-2026-20270107",
+      "type": "macro",
+      "title": "失業率",
+      "eventName": "失業率",
+      "originalEventName": "Unemployment Rate (Nov. 2026)",
+      "sourcePublishTime": "2027/01/07 18:00 Asia/Taipei",
+      "country": "歐元區",
+      "publishTime": "2027/01/07 18:00",
+      "previous": "6.6",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 29 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響全球資金成本、美元走勢與風險資產評價。",
+      "importance": "中高",
+      "timestamp": "2027/01/07 18:00",
+      "tags": [
+        "歐元區",
+        "失業率",
+        "中性"
+      ],
+      "summary": "失業率 將於 2027/01/07 18:00 公布，市場關注前值 6.6、預期 —。",
+      "event": "歐元區 失業率，前值 6.6、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響全球資金成本、美元走勢與風險資產評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://ec.europa.eu/eurostat/",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
       "id": "macro-jobless-claims-4-week-average-w-o-dec-28-2026-20270107",
       "type": "macro",
       "title": "初領失業救濟金人數",
@@ -5636,142 +5806,6 @@
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
       "source": "TradingView Economic Calendar",
       "sourceUrl": "https://www.destatis.de",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
-      "id": "macro-cpi-flash-dec-2026-20270108",
-      "type": "macro",
-      "title": "消費者物價指數 CPI",
-      "eventName": "消費者物價指數 CPI",
-      "originalEventName": "CPI Flash (Dec. 2026)",
-      "sourcePublishTime": "2027/01/08 18:00 Asia/Taipei",
-      "country": "歐元區",
-      "publishTime": "2027/01/08 18:00",
-      "previous": "104.15",
-      "forecast": "—",
-      "actual": null,
-      "status": "倒數 30 天",
-      "statusLevel": "upcoming",
-      "direction": "中性",
-      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
-      "importance": "高",
-      "timestamp": "2027/01/08 18:00",
-      "tags": [
-        "歐元區",
-        "消費者物價指數",
-        "中性"
-      ],
-      "summary": "消費者物價指數 CPI 將於 2027/01/08 18:00 公布，市場關注前值 104.15、預期 —。",
-      "event": "歐元區 消費者物價指數 CPI，前值 104.15、預期 —、實際 尚未公布。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://ec.europa.eu/eurostat/",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
-      "id": "macro-core-inflation-rate-yoy-flash-dec-2026-20270108",
-      "type": "macro",
-      "title": "核心通膨率",
-      "eventName": "核心通膨率",
-      "originalEventName": "Core Inflation Rate YoY Flash (Dec. 2026)",
-      "sourcePublishTime": "2027/01/08 18:00 Asia/Taipei",
-      "country": "歐元區",
-      "publishTime": "2027/01/08 18:00",
-      "previous": "2.4",
-      "forecast": "—",
-      "actual": null,
-      "status": "倒數 30 天",
-      "statusLevel": "upcoming",
-      "direction": "中性",
-      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
-      "importance": "中高",
-      "timestamp": "2027/01/08 18:00",
-      "tags": [
-        "歐元區",
-        "核心通膨率",
-        "中性"
-      ],
-      "summary": "核心通膨率 將於 2027/01/08 18:00 公布，市場關注前值 2.4、預期 —。",
-      "event": "歐元區 核心通膨率，前值 2.4、預期 —、實際 尚未公布。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://ec.europa.eu/eurostat/",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
-      "id": "macro-inflation-rate-yoy-flash-dec-2026-20270108",
-      "type": "macro",
-      "title": "通膨率",
-      "eventName": "通膨率",
-      "originalEventName": "Inflation Rate YoY Flash (Dec. 2026)",
-      "sourcePublishTime": "2027/01/08 18:00 Asia/Taipei",
-      "country": "歐元區",
-      "publishTime": "2027/01/08 18:00",
-      "previous": "3.7",
-      "forecast": "—",
-      "actual": null,
-      "status": "倒數 30 天",
-      "statusLevel": "upcoming",
-      "direction": "中性",
-      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
-      "importance": "中高",
-      "timestamp": "2027/01/08 18:00",
-      "tags": [
-        "歐元區",
-        "通膨率",
-        "中性"
-      ],
-      "summary": "通膨率 將於 2027/01/08 18:00 公布，市場關注前值 3.7、預期 —。",
-      "event": "歐元區 通膨率，前值 3.7、預期 —、實際 尚未公布。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://ec.europa.eu/eurostat/",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
-      "id": "macro-unemployment-rate-nov-2026-20270108",
-      "type": "macro",
-      "title": "失業率",
-      "eventName": "失業率",
-      "originalEventName": "Unemployment Rate (Nov. 2026)",
-      "sourcePublishTime": "2027/01/08 18:00 Asia/Taipei",
-      "country": "歐元區",
-      "publishTime": "2027/01/08 18:00",
-      "previous": "6.6",
-      "forecast": "—",
-      "actual": null,
-      "status": "倒數 30 天",
-      "statusLevel": "upcoming",
-      "direction": "中性",
-      "impact": "影響全球資金成本、美元走勢與風險資產評價。",
-      "importance": "中高",
-      "timestamp": "2027/01/08 18:00",
-      "tags": [
-        "歐元區",
-        "失業率",
-        "中性"
-      ],
-      "summary": "失業率 將於 2027/01/08 18:00 公布，市場關注前值 6.6、預期 —。",
-      "event": "歐元區 失業率，前值 6.6、預期 —、實際 尚未公布。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響全球資金成本、美元走勢與風險資產評價。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://ec.europa.eu/eurostat/",
       "sourceList": [
         "TradingView Economic Calendar"
       ]
@@ -6110,6 +6144,6 @@
     "horizonDays": 62,
     "calendarWindow": "2026-11-25~2027-02-09",
     "automation": "GitHub Actions macro-due-check every 30 minutes; fetch actual values after publish time.",
-    "fetchedEvents": 174
+    "fetchedEvents": 175
   }
 }
