@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/12/10 07:46",
+  "updatedAt": "2026/12/10 12:26",
   "status": "運作中",
   "summary": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "label": "即將公布",
-      "value": 110,
+      "value": 109,
       "unit": "個",
       "icon": "file"
     },
@@ -30,7 +30,7 @@
     {
       "label": "下一個事件",
       "value": "核心通膨率",
-      "unit": "倒數 14 小時",
+      "unit": "倒數 10 小時",
       "icon": "filter"
     }
   ],
@@ -2321,7 +2321,7 @@
       "previous": "0.3",
       "forecast": "0.2",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2355,7 +2355,7 @@
       "previous": "0.4",
       "forecast": "-0.1",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2389,7 +2389,7 @@
       "previous": "331.147",
       "forecast": "335.947",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2424,7 +2424,7 @@
       "previous": "339.9",
       "forecast": "—",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2458,7 +2458,7 @@
       "previous": "194",
       "forecast": "191",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響就業強弱、薪資通膨與聯準會政策預期。",
@@ -2492,7 +2492,7 @@
       "previous": "0.3%",
       "forecast": "0.2%",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2526,7 +2526,7 @@
       "previous": "0.3",
       "forecast": "—",
       "actual": null,
-      "status": "倒數 17 小時",
+      "status": "倒數 12 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -3836,7 +3836,7 @@
       "country": "英國",
       "publishTime": "2026/12/17 20:00",
       "previous": "4",
-      "forecast": "—",
+      "forecast": "4",
       "actual": null,
       "status": "倒數 7 天",
       "statusLevel": "upcoming",
@@ -3849,8 +3849,8 @@
         "FOMC",
         "中性"
       ],
-      "summary": "FOMC 利率決議 將於 2026/12/17 20:00 公布，市場關注前值 4、預期 —。",
-      "event": "英國 FOMC 利率決議，前值 4、預期 —、實際 尚未公布。",
+      "summary": "FOMC 利率決議 將於 2026/12/17 20:00 公布，市場關注前值 4、預期 4。",
+      "event": "英國 FOMC 利率決議，前值 4、預期 4、實際 尚未公布。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響全球資金成本、美元走勢與風險資產評價。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
@@ -4410,40 +4410,6 @@
       ]
     },
     {
-      "id": "macro-adp-employment-change-weekly-w-o-dec-7-2026-20261229",
-      "type": "macro",
-      "title": "ADP 就業人數",
-      "eventName": "ADP 就業人數",
-      "originalEventName": "ADP Employment Change Weekly (w/o Dec. 7, 2026)",
-      "sourcePublishTime": "2026/12/29 21:15 Asia/Taipei",
-      "country": "美國",
-      "publishTime": "2026/12/29 21:15",
-      "previous": "—",
-      "forecast": "—",
-      "actual": null,
-      "status": "倒數 19 天",
-      "statusLevel": "upcoming",
-      "direction": "中性",
-      "impact": "影響市場風險偏好與資金輪動。",
-      "importance": "中高",
-      "timestamp": "2026/12/29 21:15",
-      "tags": [
-        "美國",
-        "ADP",
-        "中性"
-      ],
-      "summary": "ADP 就業人數 將於 2026/12/29 21:15 公布，市場關注前值 —、預期 —。",
-      "event": "美國 ADP 就業人數，前值 —、預期 —、實際 尚未公布。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響市場風險偏好與資金輪動。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://tw.tradingview.com/economic-calendar/",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
       "id": "macro-chicago-pmi-dec-2026-20261230",
       "type": "macro",
       "title": "PMI 採購經理人指數",
@@ -4541,40 +4507,6 @@
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
       "source": "TradingView Economic Calendar",
       "sourceUrl": "https://www.pmi.spglobal.com/public",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
-      "id": "macro-s-p-global-manufacturing-pmi-final-dec-2026-20270101",
-      "type": "macro",
-      "title": "製造業 PMI",
-      "eventName": "製造業 PMI",
-      "originalEventName": "S&P Global Manufacturing PMI Final (Dec. 2026)",
-      "sourcePublishTime": "2027/01/01 22:45 Asia/Taipei",
-      "country": "美國",
-      "publishTime": "2027/01/01 22:45",
-      "previous": "—",
-      "forecast": "—",
-      "actual": null,
-      "status": "倒數 22 天",
-      "statusLevel": "upcoming",
-      "direction": "中性",
-      "impact": "影響市場風險偏好與資金輪動。",
-      "importance": "中高",
-      "timestamp": "2027/01/01 22:45",
-      "tags": [
-        "美國",
-        "製造業",
-        "中性"
-      ],
-      "summary": "製造業 PMI 將於 2027/01/01 22:45 公布，市場關注前值 —、預期 —。",
-      "event": "美國 製造業 PMI，前值 —、預期 —、實際 尚未公布。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響市場風險偏好與資金輪動。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://tw.tradingview.com/economic-calendar/",
       "sourceList": [
         "TradingView Economic Calendar"
       ]
@@ -4740,6 +4672,40 @@
       ],
       "summary": "製造業 PMI 將於 2027/01/04 17:30 公布，市場關注前值 —、預期 —。",
       "event": "英國 製造業 PMI，前值 —、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響市場風險偏好與資金輪動。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://tw.tradingview.com/economic-calendar/",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-s-p-global-manufacturing-pmi-final-dec-2026-20270104",
+      "type": "macro",
+      "title": "製造業 PMI",
+      "eventName": "製造業 PMI",
+      "originalEventName": "S&P Global Manufacturing PMI Final (Dec. 2026)",
+      "sourcePublishTime": "2027/01/04 22:45 Asia/Taipei",
+      "country": "美國",
+      "publishTime": "2027/01/04 22:45",
+      "previous": "—",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 25 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響市場風險偏好與資金輪動。",
+      "importance": "中高",
+      "timestamp": "2027/01/04 22:45",
+      "tags": [
+        "美國",
+        "製造業",
+        "中性"
+      ],
+      "summary": "製造業 PMI 將於 2027/01/04 22:45 公布，市場關注前值 —、預期 —。",
+      "event": "美國 製造業 PMI，前值 —、預期 —、實際 尚未公布。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
       "impactDetail": "影響市場風險偏好與資金輪動。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
@@ -6205,6 +6171,6 @@
     "horizonDays": 62,
     "calendarWindow": "2026-11-26~2027-02-10",
     "automation": "GitHub Actions macro-due-check every 30 minutes; fetch actual values after publish time.",
-    "fetchedEvents": 177
+    "fetchedEvents": 176
   }
 }
