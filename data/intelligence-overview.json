@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026/12/13 12:25",
+  "updatedAt": "2026/12/14 07:45",
   "status": "運作中",
   "cards": [
     {
       "label": "今日偵測情報",
-      "value": 266,
+      "value": 271,
       "unit": "筆",
       "icon": "file"
     },
     {
       "label": "高重要度訊號",
-      "value": 50,
+      "value": 52,
       "unit": "筆",
       "icon": "alert",
       "accent": "orange"
