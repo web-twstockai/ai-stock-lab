@@ -1,5 +1,5 @@
 window.IntelligenceOverviewData = {
-  "updatedAt": "2026/12/22 07:46",
+  "updatedAt": "2026/12/22 18:30",
   "status": "運作中",
   "cards": [
     {
@@ -10,7 +10,7 @@ window.IntelligenceOverviewData = {
     },
     {
       "label": "高重要度訊號",
-      "value": 104,
+      "value": 91,
       "unit": "筆",
       "icon": "alert",
       "accent": "orange"
@@ -60,11 +60,11 @@ window.IntelligenceOverviewData = {
         ],
         [
           "投信連買",
-          "32 筆"
+          "35 筆"
         ],
         [
           "三大法人同步買",
-          "32 筆"
+          "7 筆"
         ]
       ],
       "rule": "偵測外資、投信、自營商買賣超，僅保留台股個股並排除 ETF 與基金。"
@@ -92,148 +92,54 @@ window.IntelligenceOverviewData = {
   ],
   "items": [
     {
-      "id": "inst-2317-20261221",
+      "id": "inst-2891-20261222",
       "type": "institutional",
-      "title": "2317 鴻海",
-      "stockCode": "2317",
-      "stockName": "鴻海",
-      "sector": "其他電子業",
-      "group": "其他電子業",
-      "institutionType": "投信",
+      "title": "2891 中信金",
+      "stockCode": "2891",
+      "stockName": "中信金",
+      "sector": "金融保險",
+      "group": "金融保險",
+      "institutionType": "自營商",
       "direction": "連買",
-      "days": 4,
-      "consecutiveBuyDays": 4,
+      "days": 10,
+      "consecutiveBuyDays": 10,
       "streaks": {
-        "外資": 0,
-        "投信": 4,
-        "自營商": 3
+        "外資": 6,
+        "投信": 0,
+        "自營商": 10
       },
-      "latestNetBuy": 10793,
-      "buyVolume": 24651,
-      "buyAmount": 54.85,
-      "syncCount": 2,
-      "importance": "高",
-      "timestamp": "2026/12/21 18:20",
-      "tags": [
-        "投信",
-        "連買",
-        "其他電子業",
-        "3D技術",
-        "3D感測"
-      ],
-      "summary": "投信連買，近 10 個交易日正買合計 24,651 張，估算金額約 54.85 億元。",
-      "event": "投信連買 4 日，近 10 個交易日正買合計 24,651 張；最新日外資 -3,283 張、投信 10,793 張、自營商 914 張。",
-      "ai": "法人買盤集中在 其他電子業，若量能與價格同步維持，代表資金對該標的評價正在升溫。",
-      "impact": "短線可能提升市場關注度，並帶動同族群資金比較效應。",
-      "risk": "法人買超不保證股價延續，仍需搭配價格位置、成交量與大盤風險判斷。",
-      "source": "TWSE T86 / TPEx dailyTrade 三大法人買賣超；Yahoo 股市法人買賣交叉驗證",
-      "totalPositiveLots": 59837.797,
-      "yahooVerification": {
-        "status": "matched",
-        "source": "https://tw.stock.yahoo.com/quote/2317.TW/institutional-trading",
-        "latestNetBuy": 10793,
-        "days": 4,
-        "latestForeign": -3283,
-        "latestTrust": 10793,
-        "latestDealer": 914
-      }
-    },
-    {
-      "id": "inst-3481-20261221",
-      "type": "institutional",
-      "title": "3481 群創",
-      "stockCode": "3481",
-      "stockName": "群創",
-      "sector": "光電業",
-      "group": "光電業",
-      "institutionType": "外資",
-      "direction": "同步買超",
-      "days": 2,
-      "consecutiveBuyDays": 2,
-      "streaks": {
-        "外資": 2,
-        "投信": 1,
-        "自營商": 2
-      },
-      "latestNetBuy": 17735,
-      "buyVolume": 69796,
+      "latestNetBuy": 843,
+      "buyVolume": 20965,
       "buyAmount": 0,
-      "syncCount": 3,
-      "importance": "高",
-      "timestamp": "2026/12/21 18:20",
-      "tags": [
-        "外資",
-        "同步買超",
-        "光電業",
-        "Android",
-        "AppleCar"
-      ],
-      "summary": "外資同步買超，近 10 個交易日正買合計 69,796 張，估算金額約 0.00 億元。",
-      "event": "外資連買 2 日，近 10 個交易日正買合計 69,796 張；最新日外資 17,735 張、投信 57 張、自營商 3,288 張。",
-      "ai": "法人買盤集中在 光電業，若量能與價格同步維持，代表資金對該標的評價正在升溫。",
-      "impact": "短線可能提升市場關注度，並帶動同族群資金比較效應。",
-      "risk": "法人買超不保證股價延續，仍需搭配價格位置、成交量與大盤風險判斷。",
-      "source": "TWSE T86 / TPEx dailyTrade 三大法人買賣超；Yahoo 股市法人買賣交叉驗證",
-      "totalPositiveLots": 81219.874,
-      "yahooVerification": {
-        "status": "matched",
-        "source": "https://tw.stock.yahoo.com/quote/3481.TW/institutional-trading",
-        "latestNetBuy": 17735,
-        "days": 2,
-        "latestForeign": 17735,
-        "latestTrust": 57,
-        "latestDealer": 3288
-      }
-    },
-    {
-      "id": "inst-2303-20261221",
-      "type": "institutional",
-      "title": "2303 聯電",
-      "stockCode": "2303",
-      "stockName": "聯電",
-      "sector": "半導體",
-      "group": "半導體",
-      "institutionType": "投信",
-      "direction": "連買",
-      "days": 2,
-      "consecutiveBuyDays": 2,
-      "streaks": {
-        "外資": 0,
-        "投信": 2,
-        "自營商": 1
-      },
-      "latestNetBuy": 28331,
-      "buyVolume": 58980,
-      "buyAmount": 50.72,
       "syncCount": 2,
       "importance": "高",
-      "timestamp": "2026/12/21 18:20",
+      "timestamp": "2026/12/22 18:20",
       "tags": [
-        "投信",
+        "自營商",
         "連買",
-        "半導體",
-        "手機",
-        "車用電子相關"
+        "金融保險",
+        "金融業",
+        "銀行"
       ],
-      "summary": "投信連買，近 10 個交易日正買合計 58,980 張，估算金額約 50.72 億元。",
-      "event": "投信連買 2 日，近 10 個交易日正買合計 58,980 張；最新日外資 -15,729 張、投信 28,331 張、自營商 1,597 張。",
-      "ai": "法人買盤集中在 半導體，若量能與價格同步維持，代表資金對該標的評價正在升溫。",
+      "summary": "自營商連買，近 10 個交易日正買合計 20,965 張，估算金額約 0.00 億元。",
+      "event": "自營商連買 10 日，近 10 個交易日正買合計 20,965 張；最新日外資 99,682 張、投信 -142,521 張、自營商 843 張。",
+      "ai": "法人買盤集中在 金融保險，若量能與價格同步維持，代表資金對該標的評價正在升溫。",
       "impact": "短線可能提升市場關注度，並帶動同族群資金比較效應。",
       "risk": "法人買超不保證股價延續，仍需搭配價格位置、成交量與大盤風險判斷。",
       "source": "TWSE T86 / TPEx dailyTrade 三大法人買賣超；Yahoo 股市法人買賣交叉驗證",
-      "totalPositiveLots": 110723.408,
+      "totalPositiveLots": 414970.234,
       "yahooVerification": {
-        "status": "matched",
-        "source": "https://tw.stock.yahoo.com/quote/2303.TW/institutional-trading",
-        "latestNetBuy": 28331,
-        "days": 2,
-        "latestForeign": -15729,
-        "latestTrust": 28331,
-        "latestDealer": 1597
+        "status": "days-different",
+        "source": "https://tw.stock.yahoo.com/quote/2891.TW/institutional-trading",
+        "latestNetBuy": 843,
+        "days": 14,
+        "latestForeign": 99682,
+        "latestTrust": -142521,
+        "latestDealer": 843
       }
     },
     {
-      "id": "inst-1303-20261221",
+      "id": "inst-1303-20261222",
       "type": "institutional",
       "title": "1303 南亞",
       "stockCode": "1303",
@@ -242,19 +148,19 @@ window.IntelligenceOverviewData = {
       "group": "塑膠工業",
       "institutionType": "外資",
       "direction": "連買",
-      "days": 2,
-      "consecutiveBuyDays": 2,
+      "days": 3,
+      "consecutiveBuyDays": 3,
       "streaks": {
-        "外資": 2,
+        "外資": 3,
         "投信": 0,
-        "自營商": 1
+        "自營商": 2
       },
-      "latestNetBuy": 33138,
-      "buyVolume": 66942,
-      "buyAmount": 131.88,
+      "latestNetBuy": 18285,
+      "buyVolume": 85227,
+      "buyAmount": 171.31,
       "syncCount": 2,
       "importance": "高",
-      "timestamp": "2026/12/21 18:20",
+      "timestamp": "2026/12/22 18:20",
       "tags": [
         "外資",
         "連買",
@@ -262,21 +168,115 @@ window.IntelligenceOverviewData = {
         "APPLE概念",
         "越南設廠"
       ],
-      "summary": "外資連買，近 10 個交易日正買合計 66,942 張，估算金額約 131.88 億元。",
-      "event": "外資連買 2 日，近 10 個交易日正買合計 66,942 張；最新日外資 33,138 張、投信 -28,485 張、自營商 1,912 張。",
+      "summary": "外資連買，近 10 個交易日正買合計 85,227 張，估算金額約 171.31 億元。",
+      "event": "外資連買 3 日，近 10 個交易日正買合計 85,227 張；最新日外資 18,285 張、投信 -23,736 張、自營商 882 張。",
       "ai": "法人買盤集中在 塑膠工業，若量能與價格同步維持，代表資金對該標的評價正在升溫。",
       "impact": "短線可能提升市場關注度，並帶動同族群資金比較效應。",
       "risk": "法人買超不保證股價延續，仍需搭配價格位置、成交量與大盤風險判斷。",
       "source": "TWSE T86 / TPEx dailyTrade 三大法人買賣超；Yahoo 股市法人買賣交叉驗證",
-      "totalPositiveLots": 77916.0,
+      "totalPositiveLots": 96771.975,
       "yahooVerification": {
         "status": "matched",
         "source": "https://tw.stock.yahoo.com/quote/1303.TW/institutional-trading",
-        "latestNetBuy": 33138,
-        "days": 2,
-        "latestForeign": 33138,
-        "latestTrust": -28485,
-        "latestDealer": 1912
+        "latestNetBuy": 18285,
+        "days": 3,
+        "latestForeign": 18285,
+        "latestTrust": -23736,
+        "latestDealer": 882
+      }
+    },
+    {
+      "id": "inst-2880-20261222",
+      "type": "institutional",
+      "title": "2880 華南金",
+      "stockCode": "2880",
+      "stockName": "華南金",
+      "sector": "金融保險",
+      "group": "金融保險",
+      "institutionType": "自營商",
+      "direction": "連買",
+      "days": 10,
+      "consecutiveBuyDays": 10,
+      "streaks": {
+        "外資": 6,
+        "投信": 0,
+        "自營商": 10
+      },
+      "latestNetBuy": 1890,
+      "buyVolume": 19610,
+      "buyAmount": 0,
+      "syncCount": 2,
+      "importance": "高",
+      "timestamp": "2026/12/22 18:20",
+      "tags": [
+        "自營商",
+        "連買",
+        "金融保險",
+        "官股企業",
+        "金融業"
+      ],
+      "summary": "自營商連買，近 10 個交易日正買合計 19,610 張，估算金額約 0.00 億元。",
+      "event": "自營商連買 10 日，近 10 個交易日正買合計 19,610 張；最新日外資 115,246 張、投信 -143,524 張、自營商 1,890 張。",
+      "ai": "法人買盤集中在 金融保險，若量能與價格同步維持，代表資金對該標的評價正在升溫。",
+      "impact": "短線可能提升市場關注度，並帶動同族群資金比較效應。",
+      "risk": "法人買超不保證股價延續，仍需搭配價格位置、成交量與大盤風險判斷。",
+      "source": "TWSE T86 / TPEx dailyTrade 三大法人買賣超；Yahoo 股市法人買賣交叉驗證",
+      "totalPositiveLots": 406695.635,
+      "yahooVerification": {
+        "status": "days-different",
+        "source": "https://tw.stock.yahoo.com/quote/2880.TW/institutional-trading",
+        "latestNetBuy": 1890,
+        "days": 13,
+        "latestForeign": 115246,
+        "latestTrust": -143524,
+        "latestDealer": 1890
+      }
+    },
+    {
+      "id": "inst-2330-20261222",
+      "type": "institutional",
+      "title": "2330 台積電",
+      "stockCode": "2330",
+      "stockName": "台積電",
+      "sector": "半導體",
+      "group": "半導體",
+      "institutionType": "自營商",
+      "direction": "連買",
+      "days": 7,
+      "consecutiveBuyDays": 7,
+      "streaks": {
+        "外資": 0,
+        "投信": 2,
+        "自營商": 7
+      },
+      "latestNetBuy": 745,
+      "buyVolume": 10449,
+      "buyAmount": 229.35,
+      "syncCount": 2,
+      "importance": "高",
+      "timestamp": "2026/12/22 18:20",
+      "tags": [
+        "自營商",
+        "連買",
+        "半導體",
+        "3D技術",
+        "3D感測"
+      ],
+      "summary": "自營商連買，近 10 個交易日正買合計 10,449 張，估算金額約 229.35 億元。",
+      "event": "自營商連買 7 日，近 10 個交易日正買合計 10,449 張；最新日外資 -6,570 張、投信 353 張、自營商 745 張。",
+      "ai": "法人買盤集中在 半導體，若量能與價格同步維持，代表資金對該標的評價正在升溫。",
+      "impact": "短線可能提升市場關注度，並帶動同族群資金比較效應。",
+      "risk": "法人買超不保證股價延續，仍需搭配價格位置、成交量與大盤風險判斷。",
+      "source": "TWSE T86 / TPEx dailyTrade 三大法人買賣超；Yahoo 股市法人買賣交叉驗證",
+      "totalPositiveLots": 27635.027,
+      "yahooVerification": {
+        "status": "matched",
+        "source": "https://tw.stock.yahoo.com/quote/2330.TW/institutional-trading",
+        "latestNetBuy": 745,
+        "days": 7,
+        "latestForeign": -6570,
+        "latestTrust": 353,
+        "latestDealer": 745
       }
     },
     {
