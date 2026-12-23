@@ -1,10 +1,10 @@
 window.IntelligenceOverviewData = {
-  "updatedAt": "2026/12/22 18:30",
+  "updatedAt": "2026/12/23 07:45",
   "status": "運作中",
   "cards": [
     {
       "label": "今日偵測情報",
-      "value": 266,
+      "value": 267,
       "unit": "筆",
       "icon": "file"
     },
@@ -76,7 +76,7 @@ window.IntelligenceOverviewData = {
       "stats": [
         [
           "本週事件",
-          "10 個"
+          "7 個"
         ],
         [
           "下一事件",
@@ -280,6 +280,40 @@ window.IntelligenceOverviewData = {
       }
     },
     {
+      "id": "macro-fomc-20261210",
+      "type": "macro",
+      "title": "FOMC 利率決議",
+      "eventName": "FOMC 利率決議",
+      "originalEventName": "美聯儲(FOMC)新聞發布會",
+      "sourcePublishTime": "2026/12/10 03:30 Asia/Taipei",
+      "country": "美國",
+      "publishTime": "2026/12/10 03:30",
+      "previous": "—",
+      "forecast": "—",
+      "actual": null,
+      "status": "等待公布",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響全球資金成本、美元走勢與風險資產評價。",
+      "importance": "高",
+      "timestamp": "2026/12/10 03:30",
+      "tags": [
+        "美國",
+        "FOMC",
+        "中性"
+      ],
+      "summary": "FOMC 利率決議 將於 2026/12/10 03:30 公布，市場關注前值 —、預期 —。",
+      "event": "美國 FOMC 利率決議，前值 —、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響全球資金成本、美元走勢與風險資產評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "Investing.com Economic Calendar",
+      "sourceUrl": "https://hk.investing.com/economic-calendar/561431",
+      "sourceList": [
+        "Investing.com Economic Calendar"
+      ]
+    },
+    {
       "id": "macro-gdpnow-20261210",
       "type": "macro",
       "title": "GDP 經濟成長率",
@@ -348,145 +382,42 @@ window.IntelligenceOverviewData = {
       ]
     },
     {
-      "id": "macro-adp-employment-change-weekly-w-o-nov-16-2026-20261208",
+      "id": "macro-interest-rate-dec-10-2026-20261210",
       "type": "macro",
-      "title": "ADP 就業人數",
-      "eventName": "ADP 就業人數",
-      "originalEventName": "ADP Employment Change Weekly (w/o Nov. 16, 2026)",
-      "sourcePublishTime": "2026/12/08 21:15 Asia/Taipei",
+      "title": "FOMC 利率決議",
+      "eventName": "FOMC 利率決議",
+      "originalEventName": "Interest Rate (Dec. 10, 2026)",
+      "sourcePublishTime": "2026/12/10 03:00 Asia/Taipei",
       "country": "美國",
-      "publishTime": "2026/12/08 21:15",
-      "previous": "16500",
-      "forecast": "—",
-      "actual": "12000",
+      "publishTime": "2026/12/10 03:00",
+      "previous": "4",
+      "forecast": "4.25",
+      "actual": "4.25",
       "status": "已公布",
       "statusLevel": "published",
       "direction": "中性",
-      "impact": "影響市場風險偏好與資金輪動。",
+      "impact": "影響全球資金成本、美元走勢與風險資產評價。",
       "importance": "中高",
-      "timestamp": "2026/12/08 21:15",
+      "timestamp": "2026/12/10 03:00",
       "tags": [
         "美國",
-        "ADP",
+        "FOMC",
         "中性"
       ],
-      "summary": "ADP 就業人數 將於 2026/12/08 21:15 公布，市場關注前值 16500、預期 —。",
-      "event": "美國 ADP 就業人數，前值 16500、預期 —、實際 12000。",
+      "summary": "FOMC 利率決議 將於 2026/12/10 03:00 公布，市場關注前值 4、預期 4.25。",
+      "event": "美國 FOMC 利率決議，前值 4、預期 4.25、實際 4.25。",
       "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響市場風險偏好與資金輪動。",
+      "impactDetail": "影響全球資金成本、美元走勢與風險資產評價。",
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar / 鉅亨網全球經濟指標",
-      "sourceUrl": "https://tw.tradingview.com/economic-calendar/",
+      "source": "TradingView Economic Calendar / Investing.com Economic Calendar",
+      "sourceUrl": "http://www.federalreserve.gov/",
       "sourceList": [
         "TradingView Economic Calendar",
-        "鉅亨網全球經濟指標"
-      ]
-    },
-    {
-      "id": "macro-adp-employment-change-weekly-w-o-nov-9-2026-20261208",
-      "type": "macro",
-      "title": "ADP 就業人數",
-      "eventName": "ADP 就業人數",
-      "originalEventName": "ADP Employment Change Weekly (w/o Nov. 9, 2026)",
-      "sourcePublishTime": "2026/12/08 20:15 Asia/Taipei",
-      "country": "美國",
-      "publishTime": "2026/12/08 20:15",
-      "previous": "21000",
-      "forecast": "—",
-      "actual": "16500",
-      "status": "已公布",
-      "statusLevel": "published",
-      "direction": "中性",
-      "impact": "影響市場風險偏好與資金輪動。",
-      "importance": "中高",
-      "timestamp": "2026/12/08 20:15",
-      "tags": [
-        "美國",
-        "ADP",
-        "中性"
-      ],
-      "summary": "ADP 就業人數 將於 2026/12/08 20:15 公布，市場關注前值 21000、預期 —。",
-      "event": "美國 ADP 就業人數，前值 21000、預期 —、實際 16500。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響市場風險偏好與資金輪動。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://tw.tradingview.com/economic-calendar/",
-      "sourceList": [
-        "TradingView Economic Calendar"
+        "Investing.com Economic Calendar"
       ]
     }
   ],
   "macroEvents": [
-    {
-      "id": "macro-adp-employment-change-weekly-w-o-nov-9-2026-20261208",
-      "type": "macro",
-      "title": "ADP 就業人數",
-      "eventName": "ADP 就業人數",
-      "originalEventName": "ADP Employment Change Weekly (w/o Nov. 9, 2026)",
-      "sourcePublishTime": "2026/12/08 20:15 Asia/Taipei",
-      "country": "美國",
-      "publishTime": "2026/12/08 20:15",
-      "previous": "21000",
-      "forecast": "—",
-      "actual": "16500",
-      "status": "已公布",
-      "statusLevel": "published",
-      "direction": "中性",
-      "impact": "影響市場風險偏好與資金輪動。",
-      "importance": "中高",
-      "timestamp": "2026/12/08 20:15",
-      "tags": [
-        "美國",
-        "ADP",
-        "中性"
-      ],
-      "summary": "ADP 就業人數 將於 2026/12/08 20:15 公布，市場關注前值 21000、預期 —。",
-      "event": "美國 ADP 就業人數，前值 21000、預期 —、實際 16500。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響市場風險偏好與資金輪動。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar",
-      "sourceUrl": "https://tw.tradingview.com/economic-calendar/",
-      "sourceList": [
-        "TradingView Economic Calendar"
-      ]
-    },
-    {
-      "id": "macro-adp-employment-change-weekly-w-o-nov-16-2026-20261208",
-      "type": "macro",
-      "title": "ADP 就業人數",
-      "eventName": "ADP 就業人數",
-      "originalEventName": "ADP Employment Change Weekly (w/o Nov. 16, 2026)",
-      "sourcePublishTime": "2026/12/08 21:15 Asia/Taipei",
-      "country": "美國",
-      "publishTime": "2026/12/08 21:15",
-      "previous": "16500",
-      "forecast": "—",
-      "actual": "12000",
-      "status": "已公布",
-      "statusLevel": "published",
-      "direction": "中性",
-      "impact": "影響市場風險偏好與資金輪動。",
-      "importance": "中高",
-      "timestamp": "2026/12/08 21:15",
-      "tags": [
-        "美國",
-        "ADP",
-        "中性"
-      ],
-      "summary": "ADP 就業人數 將於 2026/12/08 21:15 公布，市場關注前值 16500、預期 —。",
-      "event": "美國 ADP 就業人數，前值 16500、預期 —、實際 12000。",
-      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
-      "impactDetail": "影響市場風險偏好與資金輪動。",
-      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
-      "source": "TradingView Economic Calendar / 鉅亨網全球經濟指標",
-      "sourceUrl": "https://tw.tradingview.com/economic-calendar/",
-      "sourceList": [
-        "TradingView Economic Calendar",
-        "鉅亨網全球經濟指標"
-      ]
-    },
     {
       "id": "macro-gdpnow-20261209",
       "type": "macro",
@@ -688,6 +619,74 @@ window.IntelligenceOverviewData = {
       "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
       "source": "TradingView Economic Calendar",
       "sourceUrl": "https://www.destatis.de",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-cpi-11-20261210",
+      "type": "macro",
+      "title": "消費者物價指數 CPI",
+      "eventName": "消費者物價指數 CPI",
+      "originalEventName": "德國居民消費價格指數(CPI) (月環比) (11月)",
+      "sourcePublishTime": "2026/12/10 15:00 Asia/Taipei",
+      "country": "德國",
+      "publishTime": "2026/12/10 15:00",
+      "previous": "-0.2%",
+      "forecast": "-0.5%",
+      "actual": "-0.5%",
+      "status": "已公布",
+      "statusLevel": "published",
+      "direction": "中性",
+      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "importance": "高",
+      "timestamp": "2026/12/10 15:00",
+      "tags": [
+        "德國",
+        "消費者物價指數",
+        "中性"
+      ],
+      "summary": "消費者物價指數 CPI 將於 2026/12/10 15:00 公布，市場關注前值 -0.2%、預期 -0.5%。",
+      "event": "德國 消費者物價指數 CPI，前值 -0.2%、預期 -0.5%、實際 -0.5%。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "Investing.com Economic Calendar",
+      "sourceUrl": "https://hk.investing.com/economic-calendar/561833",
+      "sourceList": [
+        "Investing.com Economic Calendar"
+      ]
+    },
+    {
+      "id": "macro-core-inflation-rate-mom-nov-2026-20261210",
+      "type": "macro",
+      "title": "核心通膨率",
+      "eventName": "核心通膨率",
+      "originalEventName": "Core Inflation Rate MoM (Nov. 2026)",
+      "sourcePublishTime": "2026/12/10 21:30 Asia/Taipei",
+      "country": "美國",
+      "publishTime": "2026/12/10 21:30",
+      "previous": "0.3",
+      "forecast": "0.2",
+      "actual": "0.2",
+      "status": "已公布",
+      "statusLevel": "published",
+      "direction": "中性",
+      "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "importance": "中高",
+      "timestamp": "2026/12/10 21:30",
+      "tags": [
+        "美國",
+        "核心通膨率",
+        "中性"
+      ],
+      "summary": "核心通膨率 將於 2026/12/10 21:30 公布，市場關注前值 0.3、預期 0.2。",
+      "event": "美國 核心通膨率，前值 0.3、預期 0.2、實際 0.2。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響美債殖利率、降息預期、科技股與金融股評價。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "https://www.bls.gov",
       "sourceList": [
         "TradingView Economic Calendar"
       ]
