@@ -1,5 +1,5 @@
 window.MacroRobotData = {
-  "updatedAt": "2026/12/23 07:45",
+  "updatedAt": "2026/12/23 12:26",
   "status": "運作中",
   "summary": [
     {
@@ -30,7 +30,7 @@ window.MacroRobotData = {
     {
       "label": "下一個事件",
       "value": "核心 PCE 物價指數",
-      "unit": "倒數 14 小時",
+      "unit": "倒數 10 小時",
       "icon": "filter"
     }
   ],
@@ -2250,7 +2250,7 @@ window.MacroRobotData = {
       "previous": "3.3",
       "forecast": "3.4",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2286,7 +2286,7 @@ window.MacroRobotData = {
       "previous": "0.3",
       "forecast": "0.1",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2321,7 +2321,7 @@ window.MacroRobotData = {
       "previous": "6.1",
       "forecast": "1.9",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
@@ -2357,7 +2357,7 @@ window.MacroRobotData = {
       "previous": "187",
       "forecast": "190",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響就業強弱、薪資通膨與聯準會政策預期。",
@@ -2391,7 +2391,7 @@ window.MacroRobotData = {
       "previous": "2.8",
       "forecast": "—",
       "actual": null,
-      "status": "倒數 16 小時",
+      "status": "倒數 11 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響美債殖利率、降息預期、科技股與金融股評價。",
