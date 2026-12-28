@@ -1,5 +1,5 @@
 window.MacroRobotData = {
-  "updatedAt": "2026/12/28 07:47",
+  "updatedAt": "2026/12/28 12:27",
   "status": "運作中",
   "summary": [
     {
@@ -10,7 +10,7 @@ window.MacroRobotData = {
     },
     {
       "label": "即將公布",
-      "value": 116,
+      "value": 117,
       "unit": "個",
       "icon": "file"
     },
@@ -30,7 +30,7 @@ window.MacroRobotData = {
     {
       "label": "下一個事件",
       "value": "Dallas Fed Manufacturing Index (Dec. 2026)",
-      "unit": "倒數 16 小時",
+      "unit": "倒數 12 小時",
       "icon": "filter"
     }
   ],
@@ -1707,7 +1707,7 @@ window.MacroRobotData = {
       "previous": "6.8",
       "forecast": "—",
       "actual": null,
-      "status": "倒數 16 小時",
+      "status": "倒數 12 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響全球資金成本、美元走勢與風險資產評價。",
@@ -5592,6 +5592,40 @@ window.MacroRobotData = {
       ]
     },
     {
+      "id": "macro-services-sentiment-jan-2027-20270128",
+      "type": "macro",
+      "title": "Services Sentiment (Jan. 2027)",
+      "eventName": "Services Sentiment (Jan. 2027)",
+      "originalEventName": "Services Sentiment (Jan. 2027)",
+      "sourcePublishTime": "2027/01/28 18:00 Asia/Taipei",
+      "country": "歐元區",
+      "publishTime": "2027/01/28 18:00",
+      "previous": "—",
+      "forecast": "—",
+      "actual": null,
+      "status": "倒數 31 天",
+      "statusLevel": "upcoming",
+      "direction": "中性",
+      "impact": "影響市場風險偏好與資金輪動。",
+      "importance": "中高",
+      "timestamp": "2027/01/28 18:00",
+      "tags": [
+        "歐元區",
+        "Services",
+        "中性"
+      ],
+      "summary": "Services Sentiment (Jan. 2027) 將於 2027/01/28 18:00 公布，市場關注前值 —、預期 —。",
+      "event": "歐元區 Services Sentiment (Jan. 2027)，前值 —、預期 —、實際 尚未公布。",
+      "ai": "目前 AI 判斷為中性觀察；若實際值與預期差距擴大，台股科技、金融與原物料族群可能出現資金重估。",
+      "impactDetail": "影響市場風險偏好與資金輪動。",
+      "risk": "總經數據公布前後波動容易放大，需留意市場預期差與政策口徑變化。",
+      "source": "TradingView Economic Calendar",
+      "sourceUrl": "http://ec.europa.eu",
+      "sourceList": [
+        "TradingView Economic Calendar"
+      ]
+    },
+    {
       "id": "macro-gdp-growth-rate-yoy-adv-q4-2026-20270128",
       "type": "macro",
       "title": "GDP 經濟成長率",
@@ -5755,6 +5789,6 @@ window.MacroRobotData = {
     "horizonDays": 62,
     "calendarWindow": "2026-12-14~2027-02-28",
     "automation": "GitHub Actions macro-due-check every 30 minutes; fetch actual values after publish time.",
-    "fetchedEvents": 164
+    "fetchedEvents": 165
   }
 };
