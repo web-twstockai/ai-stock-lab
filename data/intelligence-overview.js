@@ -4,13 +4,13 @@ window.IntelligenceOverviewData = {
   "cards": [
     {
       "label": "今日偵測情報",
-      "value": 274,
+      "value": 279,
       "unit": "筆",
       "icon": "file"
     },
     {
       "label": "高重要度訊號",
-      "value": 100,
+      "value": 103,
       "unit": "筆",
       "icon": "alert",
       "accent": "orange"
