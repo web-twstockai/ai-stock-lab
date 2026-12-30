@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026/12/30 07:46",
+  "updatedAt": "2026/12/30 12:26",
   "status": "運作中",
   "summary": [
     {
@@ -30,7 +30,7 @@
     {
       "label": "下一個事件",
       "value": "PMI 採購經理人指數",
-      "unit": "倒數 15 小時",
+      "unit": "倒數 11 小時",
       "icon": "filter"
     }
   ],
@@ -1568,7 +1568,7 @@
       "previous": "57.4",
       "forecast": "56",
       "actual": null,
-      "status": "倒數 15 小時",
+      "status": "倒數 11 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響市場風險偏好與資金輪動。",
@@ -1602,7 +1602,7 @@
       "previous": "—",
       "forecast": "—",
       "actual": null,
-      "status": "倒數 20 小時",
+      "status": "倒數 15 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響全球資金成本、美元走勢與風險資產評價。",
