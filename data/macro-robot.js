@@ -1,5 +1,5 @@
 window.MacroRobotData = {
-  "updatedAt": "2026/12/31 07:46",
+  "updatedAt": "2026/12/31 12:26",
   "status": "運作中",
   "summary": [
     {
@@ -30,7 +30,7 @@ window.MacroRobotData = {
     {
       "label": "下一個事件",
       "value": "初領失業救濟金人數",
-      "unit": "倒數 14 小時",
+      "unit": "倒數 10 小時",
       "icon": "filter"
     }
   ],
@@ -874,7 +874,7 @@ window.MacroRobotData = {
       "previous": "184.5",
       "forecast": "190",
       "actual": null,
-      "status": "倒數 14 小時",
+      "status": "倒數 10 小時",
       "statusLevel": "soon",
       "direction": "中性",
       "impact": "影響就業強弱、薪資通膨與聯準會政策預期。",
